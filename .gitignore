@@ -54,3 +54,10 @@ htmlcov/
 
 # Jupyter Notebook
 .ipynb_checkpoints
+
+# Documentation (keep only README.md)
+PHASE*.md
+TEST_SUMMARY.md
+DEPLOYMENT.md
+PUSH_TO_GITHUB.md
+GITHUB_AUTH_FIX.md
