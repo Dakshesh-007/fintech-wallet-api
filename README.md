@@ -1,6 +1,6 @@
 # 🔐 Secure P2P Transaction API
 
-A high-performance **FinTech backend API** built with **FastAPI**, featuring JWT authentication and atomic transaction support for secure peer-to-peer money transfers.
+A  **FinTech backend API** built with **FastAPI**, featuring JWT authentication and atomic transaction support for secure peer-to-peer money transfers.
 
 ## 📋 Overview
 
@@ -236,12 +236,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 This project is licensed under the MIT License.
 
-## 👤 Author
-
-**Your Name**
-- Portfolio: [your-portfolio.com](https://your-portfolio.com)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-profile)
-- GitHub: [@your-github](https://github.com/your-username)
 
 ## 🙏 Acknowledgments
 
@@ -253,9 +247,6 @@ This project is licensed under the MIT License.
 
 ⭐ **Star this repository if you find it helpful!**
 
-## 📧 Contact
-
-For any queries or suggestions, feel free to reach out at: contact@example.com
 
 ---
 
